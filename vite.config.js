@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: "/Real-State-Website-using-React-js/", // 👈 add this
+  base: "/react-Real-State-Website/", // 👈 এইটা তোমার repo নামের সাথে মিলাবে
 })
