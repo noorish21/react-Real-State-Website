@@ -1,0 +1,117 @@
+.contact {
+  position: relative;
+  padding: 100px 20px;
+  /* Background image + black gradient overlay */
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0,0,0,0.5)), 
+              url("banner.jpg") center/cover no-repeat;
+  color: #fff;
+  border-radius: 15px;
+}
+
+.contact-container {
+  display: flex;
+  gap: 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+/* Left: Text */
+.contact-text {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contact-text h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.contact-text p {
+  font-size: 16px;
+  margin-bottom: 20px;
+  line-height: 1.6;
+  color: #f0f0f0;
+}
+
+.contact-btn {
+  padding: 8px 18px;      /* smaller button */
+  font-size: 14px;        /* smaller font */
+  background-color: #e0761f;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition:  0.3s;
+  width: fit-content;      /* shrink to content */
+}
+
+.contact-btn:hover {
+  background-color: #1a5cd8;
+}
+
+/* Right: Form in white box */
+.contact-form-container {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-form {
+  background-color: #fff;
+  color: #333;
+  padding: 30px 25px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.contact-form .form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+.contact-form button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2575fc;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #1a5cd8;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .contact-text, .contact-form-container {
+    text-align: center;
+  }
+}

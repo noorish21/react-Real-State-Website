@@ -1,0 +1,67 @@
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0,0,0,0.5)), 
+              url("homee.jpg") center/cover no-repeat;
+  color: #fff;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-align: center;
+  position: relative;
+}
+
+.hero-container h1 {
+  font-size: 60px;
+  margin-bottom: 15px;
+}
+
+.hero-container p {
+  font-size: 20px;
+  margin-bottom: 30px;
+  opacity: 0.85;
+}
+
+/* Search Form */
+.hero-search {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.search-box input {
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  min-width: 180px;
+}
+
+.search-btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2575fc;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.search-btn:hover {
+  background-color: #1a5cd8;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .hero-container h1 {
+    font-size: 40px;
+  }
+
+  .hero-search {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

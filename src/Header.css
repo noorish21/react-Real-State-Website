@@ -1,0 +1,69 @@
+.header {
+  background: #3a7fff;
+  padding: 15px 30px;
+  color: #fff;
+  position: sticky;  /* Makes navbar sticky */
+  top: 0;
+  z-index: 1000;
+}
+
+/* Flex container */
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo */
+.logo a {
+  font-weight: bold;
+  font-size: 20px;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Navigation links */
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #f39c12;
+}
+
+/* Right section */
+.right-section {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.my-list {
+  color: #fff;
+}
+
+/* Sign Up button */
+.signup-btn {
+  padding: 5px 10px;
+  cursor: pointer;
+  background-color: #f39c12;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  font-weight: bold;
+  transition:  0.3s;
+}
+
+.signup-btn:hover {
+  background-color: #d35400;
+}
